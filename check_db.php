@@ -1,0 +1,8 @@
+<?php
+include 'db.php';
+$result = mysqli_query($conn, "SHOW TABLES");
+echo "Tables in database:\n";
+while ($row = mysqli_fetch_array($result)) {
+    echo $row[0] . "\n";
+}
+?>
